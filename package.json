@@ -1,0 +1,22 @@
+{
+  "name": "flarepulse",
+  "version": "1.0.0",
+  "description": "AI-Powered Product Signal Processor - Transform feedback noise into actionable insights",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:migrate": "wrangler d1 execute flarepulse-db --local --file=./schema.sql",
+    "db:seed": "wrangler d1 execute flarepulse-db --local --file=./seed.sql",
+    "db:migrate:prod": "wrangler d1 execute flarepulse-db --file=./schema.sql",
+    "db:seed:prod": "wrangler d1 execute flarepulse-db --file=./seed.sql"
+  },
+  "dependencies": {
+    "hono": "^4.4.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240529.0",
+    "typescript": "^5.4.5",
+    "wrangler": "^4.61.1"
+  }
+}

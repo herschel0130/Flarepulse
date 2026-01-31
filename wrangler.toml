@@ -1,0 +1,22 @@
+name = "flarepulse"
+main = "src/index.ts"
+compatibility_date = "2024-05-29"
+
+# D1 Database for structured feedback storage
+[[d1_databases]]
+binding = "DB"
+database_name = "flarepulse-db"
+database_id = "3a0ebfcd-c561-4c6c-927f-9c3647d6f862"
+
+# Vectorize for semantic search
+[[vectorize]]
+binding = "VECTORIZE"
+index_name = "flarepulse-embeddings"
+
+# Workers AI for sentiment analysis, tagging, and embeddings
+[ai]
+binding = "AI"
+
+# Static assets for the frontend
+[site]
+bucket = "./public"
